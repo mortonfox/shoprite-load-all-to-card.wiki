@@ -3,7 +3,7 @@
 Install web-ext:
 
 ```sh
-npm install web-ext
+npm install -g web-ext
 ```
 
 Use web-ext to pack the extension:
